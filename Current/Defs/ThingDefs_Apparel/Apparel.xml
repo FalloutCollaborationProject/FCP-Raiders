@@ -7,7 +7,7 @@
 	
 	<ThingDef Name="FCP_Raider_Armor_Base" ParentName="FCP_Armor_Machineable_Base" Abstract="True">
 		<smeltable>false</smeltable>
-		<recipeMaker Inherit= "false">
+		<recipeMaker>
 			<skillRequirements>
 				<Crafting>4</Crafting>
 			</skillRequirements>
