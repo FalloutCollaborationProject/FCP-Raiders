@@ -66,7 +66,7 @@
             <li>FCP_Apparel_Fiend_Helmet</li>
         </apparelRequired>
         <weaponTags>
-            <li MayRequire="Rick.FCP.EnergyWeapons">FCP_Flamer</li>
+            <li MayRequire="Rick.FCP.EnergyWeapons">FCP_Flame_Weapon</li>
         </weaponTags>
         <forcedTraits>
             <li>
@@ -223,7 +223,7 @@
         <combatPower>125</combatPower>
         <weaponTags>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_SMG</li>
-            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Bladed</li>
+            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Makeshift</li>
         </weaponTags>
         <forcedTraits>
             <li>
@@ -248,7 +248,7 @@
         <factionLeader>true</factionLeader>
         <combatPower>140</combatPower>
         <weaponTags>
-            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Bladed</li>
+            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Makeshift</li>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Shotgun</li>
         </weaponTags>
         <forcedTraits>
@@ -277,7 +277,7 @@
         <factionLeader>true</factionLeader>
         <combatPower>150</combatPower>
         <weaponTags>
-            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Bladed</li>
+            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Makeshift</li>
         </weaponTags>
         <forcedTraits>
             <li>
@@ -302,7 +302,7 @@
         <factionLeader>true</factionLeader>
         <combatPower>150</combatPower>
         <weaponTags>
-            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Bladed</li>
+            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Makeshift</li>
         </weaponTags>
         <forcedTraits>
             <li>

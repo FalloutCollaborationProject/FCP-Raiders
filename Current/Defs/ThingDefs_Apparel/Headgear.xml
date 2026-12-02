@@ -8,6 +8,7 @@
     <ThingDef Name="FCP_Raider_Helmet_Base" ParentName="FCP_Armor_Helmet_Makeable_Base" Abstract="True">
         <smeltable>false</smeltable>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>4</Crafting>
             </skillRequirements>
@@ -49,6 +50,7 @@
     <ThingDef Name="FCP_Fiend_Helmet_Base" ParentName="FCP_Armor_Helmet_Makeable_Base" Abstract="True">
         <smeltable>false</smeltable>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>4</Crafting>
             </skillRequirements>
@@ -238,6 +240,7 @@
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>4</Crafting>
             </skillRequirements>
@@ -272,11 +275,6 @@
                 <li>FCP_Raider_Armor</li>
             </tags>
         </apparel>
-        <comps>
-            <li Class="FCP.Core.CompProperties_LabelColored">
-                <rarity>Common</rarity>
-            </li>
-        </comps>
     </ThingDef>
 
     <!-- Armored Raider Skull Gas Mask -->
@@ -286,6 +284,7 @@
         <description>A gas mask fitted with a reinforced metal skull plate. The combination of functional protection and terrifying aesthetics makes this a favored piece of headgear among raider elites.</description>
         <label>Armored Raider Skull Gas Mask</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>5</Crafting>
             </skillRequirements>
@@ -325,6 +324,7 @@
         <description>A weathered gas mask with a corroded skull plate attached. Despite its deteriorated condition, it still provides adequate protection and maintains the intimidating raider aesthetic.</description>
         <label>Rusty Raider Skull Gas Mask</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <skillRequirements>
                 <Crafting>4</Crafting>
             </skillRequirements>
@@ -405,6 +405,13 @@
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
             </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
         </comps>
     </ThingDef>
 
@@ -454,6 +461,13 @@
         <comps>
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>
@@ -505,6 +519,13 @@
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
             </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
         </comps>
     </ThingDef>
 
@@ -516,6 +537,7 @@
         <description>A battle-worn power armor helmet showing signs of extensive use and makeshift repairs. While not pristine, it remains a formidable piece of protective gear.</description>
         <techLevel>Industrial</techLevel>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
             <skillRequirements>
                 <Crafting>7</Crafting>
@@ -571,6 +593,13 @@
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
             </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
         </comps>
     </ThingDef>
 
@@ -582,6 +611,7 @@
         <description>An unusual power armor helmet that has been modified with a Mr. Fuzzy mascot theme. Despite its absurd appearance, it provides the same protection as standard raider power armor helmets.</description>
         <techLevel>Industrial</techLevel>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
             <skillRequirements>
                 <Crafting>7</Crafting>
@@ -637,6 +667,13 @@
         <comps>
             <li Class="FCP.Core.CompProperties_LabelColored">
                 <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>

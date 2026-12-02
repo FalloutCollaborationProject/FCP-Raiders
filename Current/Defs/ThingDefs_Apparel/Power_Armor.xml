@@ -18,6 +18,7 @@
 			<EquipDelay>3.5</EquipDelay>
 		</statBases>
 		<recipeMaker>
+			<workSkill>Crafting</workSkill>
 			<researchPrerequisite>FCP_Research_Raider_Equipment</researchPrerequisite>
 			<skillRequirements>
 				<Crafting>6</Crafting>
